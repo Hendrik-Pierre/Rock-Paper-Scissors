@@ -1,0 +1,40 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background: linear-gradient(200deg ,#93b5db,#bfe8ff, #92c5ff);
+  height: 90vh;
+}
+
+h1{
+  margin-top: 25%;
+  text-align: center;
+  margin-bottom:  2rem;
+}
+
+#button-div{
+  display: flex;
+  justify-content: center;
+  color: red;
+  gap: 2rem;
+}
+
+#button-div button{
+  padding: 1rem 2.2rem 1rem 2.2rem;
+  font-size: 1.2rem;
+  background-color: rgb(34, 0, 128);
+  color: white;
+  border: none;
+  border-radius: 20px;
+}
+
+#button-div button:hover{
+  cursor: pointer;
+  opacity: 0.7;
+
+}
+
